@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free US &amp; Irish Immigration Consultation | VEWC Immigration Law</title>
+<meta name="description" content="Moving between Ireland and the US? Book a free, confidential eligibility check with immigration lawyers qualified in both countries. We reply within one working day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Hanken+Grotesk:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+/* ===== Chloe (version A): brand layer on Bootstrap 5.3 – this palette drives the whole page ===== */
+:root{--ink:#10222b;--teal:#1f5f5b;--teal-d:#164744;--brass:#d4a53a;--mist:#e3ecea;--paper:#f7f9f8;
+--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;--bs-body-bg:var(--paper);--bs-body-color:var(--ink);--bs-focus-ring-color:rgba(184,138,46,.5)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+h1,h2,h3,.navbar-brand{font-family:var(--serif);font-weight:700;line-height:1.15}
+h1{font-size:clamp(2.1rem,6vw,3.6rem)}
+:focus-visible{outline:3px solid var(--brass)!important;outline-offset:2px}
+.skip-link{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:.6rem 1rem;z-index:2000}
+.skip-link:focus{left:0}
+.navbar-brand{color:var(--teal-d)!important}
+.btn-cta{background:var(--brass);color:var(--ink);font-weight:600;border:0}
+.btn-cta:hover,.btn-cta:focus{background:#e0b457;color:var(--ink)}
+.hero{background:linear-gradient(120deg,var(--ink),var(--teal-d));color:#fff}
+.hero .lead{color:#fff}
+.hero svg{width:100%;height:auto;max-height:300px}
+.trust{color:#e8f0ef;font-size:.95rem}
+.service{background:#fff;border:1px solid #bccfcb;border-left:4px solid var(--teal);padding:1.25rem 1.5rem;height:100%}
+footer{background:var(--ink);color:#e8f0ef}footer h3{color:#fff;font-size:1rem}
+img,svg{max-width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{line-height:1.6}
+h2{font-size:clamp(1.6rem,4vw,2.3rem)}
+h3,.h3,.service h3{font-size:1.3rem}
+.navbar{min-height:68px}
+.navbar-brand{font-size:1.2rem}
+.nav-link{font-weight:500;color:var(--ink)}.nav-link:hover{color:var(--teal)}
+.btn{padding:.85rem 1.4rem;border-radius:6px;font-weight:600}
+.navbar .btn{padding:.55rem 1rem}
+.hero{padding:5rem 0 5.5rem!important}
+.hero .container{padding-top:0!important;padding-bottom:0!important}
+.hero .lead{font-size:1.15rem;font-weight:400}
+#services{padding:4rem 0!important}
+.service p{font-size:.95rem}
+footer{padding:2.5rem 0!important}
+
+/* ===== Empress: How it works (layout and type unchanged, palette swapped) ===== */
+.empress{--gold:#cb9c3c;--serif:'Source Serif 4',Georgia,serif;--sans:Inter,system-ui,sans-serif;background:var(--ink);color:var(--paper);font:16px/1.6 var(--sans)}
+.empress .wrap{max-width:1200px;margin:0 auto;padding:96px 32px}
+.empress .eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--gold);margin:0}
+.empress h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.15;max-width:700px;margin:12px 0 48px;color:inherit}
+.empress .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
+.empress .step{display:block;font-family:var(--serif);font-size:48px;line-height:1;color:var(--gold)}
+.empress h3{font-family:var(--sans);font-weight:600;font-size:20px;line-height:1.6;margin:16px 0 8px;color:inherit}
+.empress p{margin:0;color:#fff}
+@media (max-width:600px){.empress .wrap{padding:64px 20px}}
+
+/* ===== Wura: Your attorneys + Recent results ===== */
+.wura{--green:var(--teal-d);--brass-dark:#6b5013;--muted:#2f4447;--line:#d3dfdc;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--max:1120px;font:1.0625rem/1.6 var(--sans);color:var(--ink)}
+.wura h2,.wura h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;color:var(--green)}
+.wura h2{font-size:clamp(1.8rem,3.2vw,2.5rem);letter-spacing:-.01em}
+.wura h3{font-size:1.4rem}
+.wura p{margin:0 0 1em;max-width:62ch}
+.wura .section{max-width:var(--max);margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,5vw,3rem);border-top:1px solid var(--line)}
+.wura .section-head{margin-bottom:2.5rem}
+.wura .section-head p{color:var(--muted);margin-top:.75rem}
+.wura .team{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.wura .avatar{width:88px;height:88px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:#fff;font-family:var(--serif);font-size:1.7rem;margin-bottom:1.1rem}
+.wura .role{color:var(--brass-dark);font-weight:600;margin:.25rem 0 .75rem}
+.wura .team article p:last-child{color:var(--muted);margin-bottom:0}
+.wura .results{max-width:none;background:var(--green);border-top:0;color:#fff}
+.wura .results>*{max-width:calc(var(--max) - 6rem);margin-left:auto;margin-right:auto}
+.wura .results h2{color:#fff}
+.wura .results .section-head p{color:#fff}
+.wura .results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.wura .amount{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.2rem);color:#f0c75e;display:block;line-height:1.1;margin-bottom:.5rem}
+.wura .results-grid p{color:#fff}
+.wura blockquote{margin:3.5rem auto 1em;padding-top:2rem;border-top:1px solid rgba(255,255,255,.25);font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.35}
+.wura cite{display:block;margin-top:1rem;font:400 .95rem var(--sans);opacity:1;color:#e8f0ef}
+@media (max-width:900px){.wura .team,.wura .results-grid{grid-template-columns:1fr}.wura .results>*{max-width:none}}
+
+/* ===== Vakare: Common questions + Book a consultation ===== */
+.v{font-family:'Inter',system-ui,sans-serif;color:var(--ink)}
+.v .h{font-family:'Fraunces',Georgia,serif;font-weight:500;margin:0}
+.v h3{font-family:'Inter',system-ui,sans-serif;font-weight:700;line-height:normal}
+.v a{color:inherit;text-decoration:none}
+.v .vbtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:6px;font-weight:600;font-size:16px;background:var(--brass);color:var(--ink)}
+.v .vbtn:hover{background:#e0b457;color:var(--ink)}
+
+/* ===== Cookie consent banner (Chloe palette) ===== */
+.cookie{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:1040;max-width:720px;margin:0 auto;background:var(--ink);color:#fff;border-top:4px solid var(--brass);border-radius:8px;box-shadow:0 8px 30px rgba(16,34,43,.35);padding:1.25rem 1.5rem;font-size:.95rem;line-height:1.5}
+.cookie[hidden]{display:none}
+.cookie h2{font-size:1.15rem;color:#fff;margin:0 0 .4rem}
+.cookie p{margin:0 0 1rem}
+.cookie a{color:#f0c75e}
+.cookie .btn-ghost{background:transparent;color:#fff;border:2px solid #fff}
+.cookie .btn-ghost:hover{background:rgba(255,255,255,.1);color:#fff}
+#cookiePolicy .modal-content{border-radius:8px;border-top:4px solid var(--brass)}
+#cookiePolicy .modal-title{font-size:1.5rem;color:var(--teal-d)}
+#cookiePolicy h3{font-size:1.1rem;color:var(--teal-d);margin:1.5rem 0 .5rem}
+#cookiePolicy .table{font-size:.9rem}
+#cookiePolicy a{color:var(--teal)}
+footer a{color:#f0c75e}
+.lp-head .navbar-brand{margin:0;padding:0;font-size:1.25rem}
+.lp-phone{font-weight:600;color:var(--teal-d);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.lp-phone:hover{text-decoration:underline}
+.lp-eyebrow{color:#e0b457;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;margin-bottom:.75rem}
+.benefits li{padding:.25rem 0 .25rem 0;color:#fff;font-size:1.05rem}
+.benefits li span{color:#e0b457;font-weight:700;margin-right:.35rem}
+.lp-form{color:var(--ink);border:0;border-top:4px solid var(--brass);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.lp-form .form-control,.lp-form .form-select{min-height:48px;font-size:1rem;border:1.5px solid #5d7774}
+.lp-form .form-check-input{width:1.4em;height:1.4em;margin-top:.1em}
+.lp-form .text-secondary{color:#2f4447!important}
+.lp-trust{background:#fff;border-bottom:1px solid var(--mist)}
+.btn,.form-control,.form-select{min-height:44px}
+@media (max-width:575px){.lp-head .btn{padding:.5rem .8rem;font-size:.9rem}}
+.hero{position:relative;overflow:hidden;background:radial-gradient(620px 320px at 88% 0%,rgba(184,138,46,.30),transparent 65%),radial-gradient(720px 420px at 0% 100%,rgba(31,95,91,.65),transparent 65%),linear-gradient(120deg,var(--ink),var(--teal-d))}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.2px);background-size:24px 24px;-webkit-mask-image:linear-gradient(115deg,#000,transparent 75%);mask-image:linear-gradient(115deg,#000,transparent 75%);pointer-events:none}
+.hero .container{position:relative}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.5rem);letter-spacing:-.01em}
+.hero h1 .hl{color:#e0b457;box-shadow:inset 0 -.14em 0 rgba(224,180,87,.35)}
+.lp-eyebrow{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .9rem;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(255,255,255,.07);color:#f0d58f;font-size:.8rem}
+.lp-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--brass)}
+.benefits li{display:flex;align-items:center;gap:.8rem;padding:.35rem 0;margin-bottom:.25rem;background:none;border:0;border-radius:0;color:#fff}
+.benefits li .ic{flex:none;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--brass);color:var(--ink);font-size:.9rem;font-weight:700;margin:0}
+.route{max-width:460px;margin-bottom:1rem}
+.stats{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.2)}
+.stats dt{font-family:var(--serif);font-size:1.9rem;line-height:1;color:#e0b457}
+.stats dd{margin:.25rem 0 0;font-size:.9rem;color:#fff}
+.lp-form{box-shadow:0 0 0 1px rgba(255,255,255,.1),0 18px 50px rgba(0,0,0,.35)}
+.faq-i{border-top:1px solid #9fb4b0;padding:16px 0}
+.faq-i summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:32px}
+.faq-i summary::-webkit-details-marker{display:none}
+.faq-i summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--teal-d)}
+.faq-i[open] summary::after{content:"\2212"}
+.faq-i p{margin:.6rem 0 0;line-height:1.6;color:#2b3f42}
+.cookie{animation:ck .35s ease-out}
+@keyframes ck{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.cookie{animation:none}}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 160' preserveAspectRatio='none'%3E%3Cpath d='M70 135 C380 10 820 10 1130 110' fill='none' stroke='%23e0b457' stroke-width='3' stroke-dasharray='8 12' stroke-linecap='round'/%3E%3Ccircle cx='70' cy='135' r='10' fill='%23e0b457'/%3E%3Ccircle cx='1130' cy='110' r='10' fill='%23164744' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat;opacity:.6;pointer-events:none}
+@media (max-width:767px){.hero::after{height:90px;opacity:.45}}
+.hero{padding-bottom:6.5rem!important}
+.lp-head .navbar-brand{display:inline-flex;align-items:center;gap:.55rem}
+.logo{flex:none}
+.btn-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.5rem;font-size:1rem;font-weight:600;line-height:1.2;border-radius:6px;background:var(--brass);color:var(--ink);border:0;text-align:center}
+.btn-cta:hover,.btn-cta:focus{background:#e0b457;color:var(--ink)}
+.lp-head .btn-cta{padding:.6rem 1.1rem;white-space:nowrap}
+@media (max-width:575px){.lp-head .btn-cta{padding:.55rem .9rem;font-size:.95rem}}
+.cookie-bg{position:fixed;inset:0;z-index:1039;background:rgba(16,34,43,.6)}
+.cookie-bg[hidden]{display:none}
+.cookie{left:50%;right:auto;bottom:auto;top:50%;transform:translate(-50%,-50%);width:calc(100% - 2rem);max-width:520px;animation:ckp .3s ease-out}
+@keyframes ckp{from{opacity:0;transform:translate(-50%,-46%)}to{opacity:1;transform:translate(-50%,-50%)}}
+@media (prefers-reduced-motion:reduce){.cookie{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="lp-head bg-white border-bottom sticky-top">
+ <div class="container d-flex align-items-center justify-content-between gap-3 py-2">
+  <a class="navbar-brand" href="#main"><svg class="logo" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#164744"/><path d="M10 12 L20 29 L30 12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31" cy="11" r="3.5" fill="#e0b457"/></svg><span>VEWC</span></a>
+  <div class="d-flex align-items-center gap-3">
+   <a class="lp-phone" href="tel:+35310000000" aria-label="Call us on +353 1 000 0000"><span aria-hidden="true">&#9742;</span> <span class="d-none d-sm-inline">+353 1 000 0000</span><span class="d-sm-none">Call</span></a>
+   <a class="btn btn-cta" href="#enquire" data-cta="header"><span class="d-none d-sm-inline">Book a free consultation</span><span class="d-sm-none">Book now</span></a>
+  </div>
+ </div>
+</header>
+
+<main id="main">
+ <section class="hero py-5" aria-labelledby="h1">
+  <div class="container"><div class="row align-items-center g-5">
+   <div class="col-lg-7">
+    <h1 id="h1">Moving between <span class="hl">Ireland and the US?</span> Get a clear plan from lawyers qualified in both.</h1>
+    <p class="lead mb-4">Free, confidential eligibility check. A named lawyer replies within one working day.</p>
+    <ul class="benefits list-unstyled mb-4">
+     <li><span class="ic" aria-hidden="true">&#10003;</span>Honest view of which routes are open to you</li>
+     <li><span class="ic" aria-hidden="true">&#10003;</span>Fixed-fee options, explained in writing</li>
+     <li><span class="ic" aria-hidden="true">&#10003;</span>One team for both countries, start to finish</li>
+    </ul>
+   </div>
+   <div class="col-lg-5">
+    <form id="enquire" class="lp-form card card-body p-4" novalidate aria-labelledby="form-title">
+     <h2 class="h4" id="form-title">Book your free consultation</h2>
+     <p class="small text-secondary mb-3">Takes 30 seconds &middot; Free &middot; Confidential</p>
+     <div class="mb-3"><label class="form-label fw-semibold" for="name">Full name</label><input class="form-control" id="name" name="name" autocomplete="name" required aria-describedby="name-e"><div class="invalid-feedback" id="name-e">Please enter your full name.</div></div>
+     <div class="mb-3"><label class="form-label fw-semibold" for="email">Email</label><input class="form-control" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-e"><div class="invalid-feedback" id="email-e">Please enter a valid email address.</div></div>
+     <div class="mb-3"><label class="form-label fw-semibold" for="service">I need help with</label><select class="form-select" id="service" name="service" required aria-describedby="service-e"><option value="">Choose one</option><option>US immigration</option><option>Irish immigration</option><option>Both countries</option><option>Not sure yet</option></select><div class="invalid-feedback" id="service-e">Please choose an option.</div></div>
+     <div class="form-check mb-3"><input class="form-check-input" id="consent" type="checkbox" required aria-describedby="consent-e"><label class="form-check-label small" for="consent">I agree to be contacted about my enquiry.</label><div class="invalid-feedback" id="consent-e">Please tick the box to continue.</div></div>
+     <button class="btn btn-cta w-100" type="submit">Book a free consultation</button>
+     <p class="small text-secondary mt-3 mb-0"><strong>Reply within one working day.</strong> Your details are used only to reply to you. Sending this form does not create a solicitor-client relationship.</p>
+     <div class="alert alert-success mt-3 mb-0 d-none" id="ok" role="status" tabindex="-1">Thank you. We have your enquiry and will reply within one working day.</div>
+    </form>
+   </div>
+  </div></div>
+ </section>
+
+ <section class="lp-trust" aria-label="Why clients trust us">
+  <div class="container"><ul class="list-unstyled d-flex flex-wrap justify-content-center gap-2 gap-md-5 mb-0 py-3 small fw-semibold">
+   <li>Qualified in US and Irish law</li><li>Offices in Dublin and New York</li><li>Fixed-fee options</li><li>Reply within one working day</li>
+  </ul></div>
+ </section>
+
+ <section class="py-5" id="services">
+  <div class="container">
+   <div class="text-center mb-4"><h2>Immigration services</h2><p class="text-secondary">One team for the whole process, with a named lawyer on every case.</p></div>
+   <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+    <div class="col"><div class="service"><h3 class="h5">Work permits and visas</h3><p class="mb-0 small">Applications, sponsor paperwork and renewals for employees and employers.</p></div></div>
+    <div class="col"><div class="service"><h3 class="h5">Family reunification</h3><p class="mb-0 small">Spouse, partner, child and parent applications prepared with full evidence.</p></div></div>
+    <div class="col"><div class="service"><h3 class="h5">Residence and green cards</h3><p class="mb-0 small">Long-term status, permit changes and extensions.</p></div></div>
+    <div class="col"><div class="service"><h3 class="h5">Citizenship</h3><p class="mb-0 small">Naturalisation, naturalization and citizenship by descent.</p></div></div>
+    <div class="col"><div class="service"><h3 class="h5">Appeals and refusals</h3><p class="mb-0 small">Review of refused applications and representation on appeal.</p></div></div>
+    <div class="col"><div class="service"><h3 class="h5">Business immigration</h3><p class="mb-0 small">Sponsor licences, intra-company transfers and investor routes.</p></div></div>
+   </div>
+   <div class="text-center mt-4"><a class="btn btn-cta" href="#enquire" data-cta="services">Book a free consultation</a></div>
+  </div>
+ </section>
+
+ <!-- Empress: How it works -->
+ <section id="process" class="empress">
+  <div class="wrap">
+   <p class="eyebrow">How it works</p>
+   <h2>Three steps to getting started.</h2>
+   <div class="steps">
+    <div><span class="step">1</span><h3>Tell us what’s happening</h3><p>Send a short message or book a call. Everything you share is confidential.</p></div>
+    <div><span class="step">2</span><h3>Get a clear plan</h3><p>We outline your options, timeline and fees so you can decide with confidence.</p></div>
+    <div><span class="step">3</span><h3>We take it from there</h3><p>Your solicitor handles the detail and keeps you informed at every milestone.</p></div>
+   </div>
+   <p style="margin-top:48px"><a class="btn btn-cta" href="#enquire" data-cta="process">Book a free consultation</a></p>
+  </div>
+ </section>
+
+ <!-- Wura: Your attorneys + Recent results -->
+ <div class="wura">
+  <section id="attorneys" class="section">
+   <div class="section-head">
+    <h2>Your attorneys</h2>
+    <p>Senior lawyers lead every matter. You will not be handed off to a junior after the first meeting.</p>
+   </div>
+   <div class="team">
+    <article>
+     <div class="avatar" aria-hidden="true">MH</div>
+     <h3>Margaret Harlow</h3>
+     <p class="role">Managing partner, US immigration</p>
+     <p>Over 30 years guiding families and employers through US visas and green cards.</p>
+    </article>
+    <article>
+     <div class="avatar" aria-hidden="true">DR</div>
+     <h3>Daniel Reed</h3>
+     <p class="role">Partner, Irish immigration</p>
+     <p>Work permits, residence and appeals for employees and employers in Ireland.</p>
+    </article>
+    <article>
+     <div class="avatar" aria-hidden="true">PN</div>
+     <h3>Priya Nair</h3>
+     <p class="role">Partner, family and citizenship</p>
+     <p>Calm, practical guidance on family reunification and citizenship in both countries.</p>
+    </article>
+   </div>
+  </section>
+
+  <section id="results" class="section results">
+   <div class="section-head">
+    <h2>Recent results</h2>
+    <p>Past results do not guarantee a similar outcome. Every case is different.</p>
+   </div>
+   <div class="results-grid">
+    <div><span class="amount">Approved</span><p>Spouse visa granted on appeal after an initial refusal.</p></div>
+    <div><span class="amount">Granted</span><p>Critical Skills Employment Permit for a software team relocating to Dublin.</p></div>
+    <div><span class="amount">Approved</span><p>US green card for a family, with no further evidence requests.</p></div>
+   </div>
+   <blockquote>
+    &ldquo;They told me the risks on day one and never changed their story. My application was approved, and I knew what to expect the whole way.&rdquo;
+    <cite>Former client, US family green card</cite>
+   </blockquote>
+  </section>
+ </div>
+
+ <!-- Vakare: Common questions + Book a consultation -->
+ <div class="v">
+  <div id="faq" style="max-width:860px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:24px">
+   <h2 class="h" style="font-size:40px;line-height:1.15">Common questions.</h2>
+   <details class="faq-i"><summary>How much does a consultation cost?</summary><p>The eligibility check is free. If you decide to go ahead, we give you costs in writing, with fixed-fee options, before any work starts.</p></details><details class="faq-i"><summary>How long will my application take?</summary><p>Processing times are set by the authorities and vary by route. We give you a realistic range at your consultation.</p></details><details class="faq-i"><summary>Can you help if I have been refused before?</summary><p>Often there are options. We review the decision and the reasons given, then explain what can be done next.</p></details><details class="faq-i"><summary>Is my enquiry confidential?</summary><p>Yes. What you tell us is kept confidential and used only to reply to you.</p></details><details class="faq-i"><summary>Do I need to live in Ireland or the US to use you?</summary><p>No. We advise people moving in either direction, and one team covers both countries.</p></details>
+  </div>
+
+  <div id="contact" style="background:var(--teal-d);color:var(--paper)">
+   <div style="max-width:860px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:24px;align-items:flex-start">
+    <h2 class="h" style="font-size:40px;line-height:1.15">Tell us where you want to live and work.</h2>
+    <p style="margin:0;font-size:18px;line-height:1.6;color:#d6e4e2">Book a consultation to talk through your options with an immigration lawyer.</p>
+    <a class="btn btn-cta" href="#enquire" data-cta="bottom">Book a free consultation</a>
+    <div style="font-size:15px;color:#fff;display:flex;flex-wrap:wrap;gap:8px 32px"><span>+353 1 000 0000</span><span>hello@example.com</span><span>Dublin, Ireland</span><span>New York, USA</span></div>
+   </div>
+  </div>
+ </div>
+</main>
+
+<footer class="py-5 small">
+ <div class="container"><div class="row g-4">
+  <div class="col-md-6"><h3>VEWC Immigration Law</h3><p>US and Irish immigration advice for individuals, families and employers.</p></div>
+  <div class="col-6 col-md-3"><h3>Contact</h3><p class="mb-1">hello@example.com</p><p>+353 1 000 0000</p></div>
+  <div class="col-6 col-md-3"><h3>Offices</h3><p class="mb-1">Dublin, Ireland</p><p>New York, USA</p></div>
+ </div><p class="mt-4 mb-0">&copy; 2026 VEWC. &nbsp;<a href="#cookie-policy" data-bs-toggle="modal" data-bs-target="#cookiePolicy">Cookie policy</a> &middot; <a href="#" id="cookie-settings">Cookie settings</a></p></div>
+</footer>
+
+<div class="cookie-bg" id="cookie-bg" hidden></div>
+<div class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-title" aria-live="polite" hidden>
+ <h2 id="cookie-title">Cookies on this site</h2>
+ <p>We use essential cookies to make this site work. With your permission we also use analytics cookies to understand how visitors use it. You can change your choice at any time. <a href="#cookie-policy" data-bs-toggle="modal" data-bs-target="#cookiePolicy">Cookie policy</a></p>
+ <div class="d-flex flex-wrap gap-2">
+  <button type="button" class="btn btn-cta" id="cookie-accept">Accept all</button>
+  <button type="button" class="btn btn-ghost" id="cookie-reject">Reject non-essential</button>
+ </div>
+</div>
+
+<div class="modal fade" id="cookiePolicy" tabindex="-1" aria-labelledby="cookiePolicyTitle" aria-hidden="true">
+ <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+  <div class="modal-content">
+   <div class="modal-header"><h2 class="modal-title" id="cookiePolicyTitle">Cookie Policy</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+   <div class="modal-body">
+    <p class="text-secondary small">Last updated: 30 November 2026</p>
+
+    <h3>1. Who we are</h3>
+    <p>This website is operated by VEWC, an immigration law practice in Dublin, Ireland advising on US and Irish immigration matters (&ldquo;we&rdquo;, &ldquo;us&rdquo;). We are the data controller for personal data collected through cookies and similar technologies on this site. Contact: hello@example.com, +353 1 000 0000.</p>
+
+    <h3>2. What are cookies?</h3>
+    <p>Cookies are small text files placed on your device when you visit a website. We also use similar technologies, such as your browser&rsquo;s local storage. They help a site work, remember your choices and, where you agree, measure how it is used.</p>
+
+    <h3>3. What we use</h3>
+    <div class="table-responsive"><table class="table table-sm align-middle">
+     <thead><tr><th>Type</th><th>Purpose</th><th>Duration</th><th>Consent needed</th></tr></thead>
+     <tbody>
+      <tr><td>Strictly necessary (<code>cookie_consent</code>, local storage)</td><td>Remembers whether you accepted or rejected non-essential cookies.</td><td>Until you clear your browser data</td><td>No</td></tr>
+      <tr><td>Analytics</td><td>Counts visits and shows which pages are used, so we can improve the site. Only loaded if you choose &ldquo;Accept all&rdquo;.</td><td>Up to 13 months</td><td>Yes</td></tr>
+      <tr><td>Third-party content</td><td>Fonts and page styling are loaded from Google Fonts and the jsDelivr network. These providers can see your IP address when your browser requests those files.</td><td>Session</td><td>See their notices</td></tr>
+     </tbody></table></div>
+    <p>We do not use advertising or tracking cookies, and we do not sell your data.</p>
+
+    <h3>4. Our legal basis</h3>
+    <p>Under Regulation 5 of the ePrivacy Regulations (S.I. No. 336 of 2011), we need your consent before storing or accessing non-essential cookies on your device. Strictly necessary cookies do not need consent. Where cookies involve personal data, we process it under Article 6(1)(a) of the General Data Protection Regulation (GDPR) and the Data Protection Act 2018.</p>
+
+    <h3>5. Managing your choices</h3>
+    <p>You can change your mind at any time using &ldquo;Cookie settings&rdquo; in the footer of this page. You can also block or delete cookies in your browser settings, though some parts of the site may then not work as intended.</p>
+
+    <h3>6. Your rights</h3>
+    <p>You have the right to access, correct, erase, restrict or object to our use of your personal data, to data portability, and to withdraw consent at any time without affecting earlier processing. To use these rights, contact us at the details above. You may also complain to the Data Protection Commission, 21 Fitzwilliam Square South, Dublin 2, D02 RD28 (<a href="https://www.dataprotection.ie" target="_blank" rel="noopener">dataprotection.ie</a>).</p>
+
+    <h3>7. Changes to this policy</h3>
+    <p class="mb-0">We may update this policy from time to time. The date at the top shows when it was last changed.</p>
+   </div>
+   <div class="modal-footer"><button type="button" class="btn btn-cta" data-bs-dismiss="modal">Close</button></div>
+  </div>
+ </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+(function(){
+ var f=document.getElementById('enquire'),started=false;
+ function track(n,d){window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:n},d||{}));}
+ track('page_view');
+ document.querySelectorAll('[data-cta]').forEach(function(b){b.addEventListener('click',function(){track('cta_click',{cta_location:b.dataset.cta});setTimeout(function(){document.getElementById('name').focus({preventScroll:true});},500);});});
+ f.addEventListener('focusin',function(){if(!started){started=true;track('form_start');}});
+ function check(el){var v=el.value.trim(),ok=true;
+  if(el.id==='name')ok=v.length>=2;else if(el.id==='email')ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  else if(el.id==='service')ok=v!=='';else if(el.id==='consent')ok=el.checked;
+  el.classList.toggle('is-invalid',!ok);el.setAttribute('aria-invalid',!ok);return ok;}
+ var fields=[].slice.call(f.querySelectorAll('input,select'));
+ fields.forEach(function(el){el.addEventListener('blur',function(){check(el);});el.addEventListener('input',function(){if(el.classList.contains('is-invalid'))check(el);});});
+ f.addEventListener('submit',function(e){e.preventDefault();
+  var bad=fields.filter(function(el){return !check(el);});
+  if(bad.length){bad[0].focus();track('form_error');return;}
+  track('form_submit',{service:f.service.value});
+  /* TODO: send the form data to your server or form service here */
+  var ok=document.getElementById('ok');ok.classList.remove('d-none');ok.focus();f.reset();});
+})();
+(function(){
+ var KEY='cookie_consent',b=document.getElementById('cookie'),bg=document.getElementById('cookie-bg');
+ function show(v){b.hidden=!v;bg.hidden=!v;}
+ function get(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+ function set(v){try{localStorage.setItem(KEY,v);}catch(e){}
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'cookie_consent',analytics:v==='all'?'granted':'denied'});
+  show(false);}
+ if(!get()){show(true);document.getElementById('cookie-accept').focus();}
+ document.getElementById('cookie-accept').addEventListener('click',function(){set('all');});
+ document.getElementById('cookie-reject').addEventListener('click',function(){set('essential');});
+ document.getElementById('cookie-settings').addEventListener('click',function(e){e.preventDefault();show(true);document.getElementById('cookie-accept').focus();});
+})();
+</script>
+</body>
+</html>
